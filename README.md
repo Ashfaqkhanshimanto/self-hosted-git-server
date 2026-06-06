@@ -38,17 +38,41 @@ The goal was to simulate a company-style internal Git hosting solution with cont
 
 ## Screenshots
 
-Screenshots will be added in the `screenshots` folder.
+### 1. git-shell Configured for Git User
 
-Planned screenshots:
+This screenshot shows that the `git` user is configured with `git-shell`, preventing normal interactive shell access while still allowing Git operations over SSH.
 
-1. Git server running on Ubuntu
-2. UFW firewall rules
-3. git-shell configured for Git user
-4. SSH access test
-5. cgit web interface
-6. Git clone test from client
+![git-shell Configured](screenshots/01-git-shell-configured.png)
 
+### 2. Inside Network SSH Password Access
+
+This screenshot shows SSH access from the inside client using password authentication. The connection reaches the `git-shell` restriction message, confirming that authentication works but shell access is restricted.
+
+![Inside Network SSH Password Access](screenshots/02-inside-network-ssh-password-access.png)
+
+### 3. Outside Network SSH Private Key Access
+
+This screenshot shows SSH access from the outside client using private key authentication. This demonstrates controlled external access to the Git server.
+
+![Outside Network SSH Private Key Access](screenshots/03-outside-network-ssh-private-key-access.png)
+
+### 4. UFW Firewall Rules
+
+This screenshot shows the UFW firewall rules configured on the Git server to control SSH and HTTP access from internal and external networks.
+
+![UFW Firewall Rules](screenshots/04-ufw-firewall-rules.png)
+
+### 5. cgit Web Interface
+
+This screenshot shows the cgit web interface displaying the hosted Git repository through a browser.
+
+![cgit Web Interface](screenshots/05-cgit-web-interface.png)
+
+### 6. Git Clone Test
+
+This screenshot shows a repository clone test from the inside client, confirming that Git over SSH is working correctly.
+
+![Git Clone Test](screenshots/06-inside-client-git-clone-test.png)
 ## What I Learned
 
 - How Git works on a server
